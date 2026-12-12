@@ -31,7 +31,7 @@ Tablolar arasında Primary Key ve Foreign Key ilişkileri kurulmuştur.
 
 ## Kurulum ve Çalıştırma
 1. SQL Server ve SSMS kurun.
-2. Repository içerisindeki `NovaStoreDB.sql` dosyasını indirin.
+2. Repository içerisindeki `BaranGunerhanNovaStoreDB.sql` dosyasını indirin.
 3. SQL Server Management Studio üzerinden dosyayı açın.
 4. Sorguları sırasıyla çalıştırın.
 
